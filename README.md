@@ -4,6 +4,6 @@
 </p>
 
 **Requirements (Arch Linux):**
-`bash`
+- `bash`
 
 **Installation:** Just copy all files to your Neovim config directory.
