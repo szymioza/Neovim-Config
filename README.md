@@ -1,2 +1,5 @@
 # Neovim-Config
-Dotfiles for my Neovim configuration.
+<p align="justify">
+[Placeholder]
+</p>
+
